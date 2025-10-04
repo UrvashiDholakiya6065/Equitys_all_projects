@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <excludeFolder url="file://$MODULE_DIR$/calendar/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/calendar/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/calendar/build" />
+      <excludeFolder url="file://$MODULE_DIR$/enney/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/enney/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/enney/build" />
+      <excludeFolder url="file://$MODULE_DIR$/todo_app/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/todo_app/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/todo_app/build" />
+      <excludeFolder url="file://$MODULE_DIR$/equity_tasks/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/equity_tasks/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/equity_tasks/build" />
+      <excludeFolder url="file://$MODULE_DIR$/todo_app2/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/todo_app2/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/todo_app2/build" />
+      <excludeFolder url="file://$MODULE_DIR$/chat_app/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/chat_app/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/chat_app/build" />
+      <excludeFolder url="file://$MODULE_DIR$/equity_tasks/budget_management/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/equity_tasks/budget_management/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/equity_tasks/budget_management/build" />
+      <excludeFolder url="file://$MODULE_DIR$/practice_project/demo_projects/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/practice_project/demo_projects/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/practice_project/demo_projects/build" />
+      <excludeFolder url="file://$MODULE_DIR$/quiz/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/quiz/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/quiz/build" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>

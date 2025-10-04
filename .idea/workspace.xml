@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="NONE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="0c5cbefd-da68-483d-b5df-1e0ea74fc509" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/habit_tracker_app/lib/Screens/demo.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/habit_tracker_app/android/app/src/main/AndroidManifest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/habit_tracker_app/android/app/src/main/AndroidManifest.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/habit_tracker_app/lib/Controller/Habit_Controller/habit_controller.dart" beforeDir="false" afterPath="$PROJECT_DIR$/habit_tracker_app/lib/Controller/Habit_Controller/habit_controller.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/habit_tracker_app/lib/Model/Habit_Model/habit_model.dart" beforeDir="false" afterPath="$PROJECT_DIR$/habit_tracker_app/lib/Model/Habit_Model/habit_model.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/habit_tracker_app/lib/Screens/complate_habit.dart" beforeDir="false" afterPath="$PROJECT_DIR$/habit_tracker_app/lib/Screens/complate_habit.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/habit_tracker_app/lib/Screens/create_habit.dart" beforeDir="false" afterPath="$PROJECT_DIR$/habit_tracker_app/lib/Screens/create_habit.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/habit_tracker_app/lib/Screens/home_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/habit_tracker_app/lib/Screens/home_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/habit_tracker_app/lib/Services/Db_Services/db_services.dart" beforeDir="false" afterPath="$PROJECT_DIR$/habit_tracker_app/lib/Services/Db_Services/db_services.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/habit_tracker_app/pubspec.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/habit_tracker_app/pubspec.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/split_wise_app/lib/Add_Expenses/add_expenses.dart" beforeDir="false" afterPath="$PROJECT_DIR$/split_wise_app/lib/Add_Expenses/add_expenses.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/split_wise_app/pubspec.lock" beforeDir="false" afterPath="$PROJECT_DIR$/split_wise_app/pubspec.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/split_wise_app/pubspec.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/split_wise_app/pubspec.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/splitexpenses_app/lib/Db_Service/db_service.dart" beforeDir="false" afterPath="$PROJECT_DIR$/splitexpenses_app/lib/Db_Service/db_service.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/splitexpenses_app/lib/Models/Expense_Model/expense_model.dart" beforeDir="false" afterPath="$PROJECT_DIR$/splitexpenses_app/lib/Models/Expense_Model/expense_model.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/splitexpenses_app/lib/Models/Expense_Split_Model/expense_split_model.dart" beforeDir="false" afterPath="$PROJECT_DIR$/splitexpenses_app/lib/Models/Expense_Split_Model/expense_split_model.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/splitexpenses_app/lib/Models/User_Model/user_model.dart" beforeDir="false" afterPath="$PROJECT_DIR$/splitexpenses_app/lib/Models/User_Model/user_model.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/splitexpenses_app/lib/Screens/AddMember_Details/addMember_details.dart" beforeDir="false" afterPath="$PROJECT_DIR$/splitexpenses_app/lib/Screens/AddMember_Details/addMember_details.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/splitexpenses_app/lib/Screens/Add_Expense/add_expense.dart" beforeDir="false" afterPath="$PROJECT_DIR$/splitexpenses_app/lib/Screens/Add_Expense/add_expense.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/splitexpenses_app/lib/Screens/Add_Members/add_members.dart" beforeDir="false" afterPath="$PROJECT_DIR$/splitexpenses_app/lib/Screens/Add_Members/add_members.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/splitexpenses_app/lib/Screens/Bottom_Navigation/bottom_navigation.dart" beforeDir="false" afterPath="$PROJECT_DIR$/splitexpenses_app/lib/Screens/Bottom_Navigation/bottom_navigation.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/splitexpenses_app/lib/Screens/Create_Group/create_group.dart" beforeDir="false" afterPath="$PROJECT_DIR$/splitexpenses_app/lib/Screens/Create_Group/create_group.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/splitexpenses_app/lib/Screens/Equally_Split/equally_split.dart" beforeDir="false" afterPath="$PROJECT_DIR$/splitexpenses_app/lib/Screens/Equally_Split/equally_split.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/splitexpenses_app/lib/Screens/Group_List/group_list.dart" beforeDir="false" afterPath="$PROJECT_DIR$/splitexpenses_app/lib/Screens/Group_List/group_list.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/splitexpenses_app/lib/Screens/Multiple_People_Pay/multiple_people_pay.dart" beforeDir="false" afterPath="$PROJECT_DIR$/splitexpenses_app/lib/Screens/Multiple_People_Pay/multiple_people_pay.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/splitexpenses_app/lib/Screens/Settle_Up/settle_up.dart" beforeDir="false" afterPath="$PROJECT_DIR$/splitexpenses_app/lib/Screens/Settle_Up/settle_up.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/splitexpenses_app/lib/Screens/SplitExpense_Details/splitExpense_details.dart" beforeDir="false" afterPath="$PROJECT_DIR$/splitexpenses_app/lib/Screens/SplitExpense_Details/splitExpense_details.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/splitexpenses_app/lib/Screens/Who_Paid/who_paid.dart" beforeDir="false" afterPath="$PROJECT_DIR$/splitexpenses_app/lib/Screens/Who_Paid/who_paid.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/splitexpenses_app/lib/Split_Controller/split_controller.dart" beforeDir="false" afterPath="$PROJECT_DIR$/splitexpenses_app/lib/Split_Controller/split_controller.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/splitexpenses_app/lib/main.dart" beforeDir="false" afterPath="$PROJECT_DIR$/splitexpenses_app/lib/main.dart" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/chat_app" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;UrvashiDholakiya6065&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/UrvashiDholakiya6065/Chat_App.git&quot;,
+    &quot;accountId&quot;: &quot;74433e20-dab4-4019-b252-67c01d7a7f45&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="2v79h6fBRi02Dortaf7T8wTjVRp" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "dart.analysis.tool.window.visible": "false",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Development/U-Projects/treatwalk",
+    "settings.editor.selected.configurable": "dart.settings",
+    "show.migrate.to.gradle.popup": "false"
+  }
+}]]></component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="0c5cbefd-da68-483d-b5df-1e0ea74fc509" name="Changes" comment="" />
+      <created>1743485361829</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1743485361829</updated>
+    </task>
+    <servers />
+  </component>
+</project>
